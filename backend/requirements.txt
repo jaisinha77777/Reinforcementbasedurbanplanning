@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+pydantic
+numpy
+opencv-python
+scipy
+matplotlib
+pillow

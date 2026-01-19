@@ -1,0 +1,13 @@
+@echo off
+echo Starting Urban Planning AI Frontend...
+cd frontend
+if not exist node_modules (
+    echo Installing dependencies...
+    npm install
+)
+if not exist .env.local (
+    echo Creating .env.local...
+    echo NEXT_PUBLIC_API_URL=http://localhost:8000 > .env.local
+)
+echo Starting Next.js development server...
+npm run dev
